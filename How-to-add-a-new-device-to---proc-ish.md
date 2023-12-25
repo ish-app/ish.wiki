@@ -3,7 +3,7 @@ This is an example of how you would add a new device to /proc/ish.  This example
 
 ## Creating the device entry
 Note that device entries should be added in alphabetical order.
-
+ 
 Edit fs/proc/ish.c
 
 **Initial**
