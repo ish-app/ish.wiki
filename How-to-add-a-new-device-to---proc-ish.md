@@ -24,7 +24,7 @@ struct proc_children proc_ish_children = PROC_CHILDREN({
     {".defaults", S_IFDIR, .readdir = proc_ish_underlying_defaults_readdir},
     {"defaults", S_IFDIR, .readdir = proc_ish_defaults_readdir},
     {"documents", .show = proc_ish_show_documents},
-    {"host_info", .show = proc_ish_show_host_info},  // Add host information
+    {"host_info", .show = proc_ish_show_host_info},  // Add host hardware related information
     {"version", .show = proc_ish_show_version},
 });
 ```
