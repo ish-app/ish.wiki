@@ -29,6 +29,8 @@ struct proc_children proc_ish_children = PROC_CHILDREN({
 });
 ```
 
+## Create device function and extern declaration
+
 Add the function definition earlier in the file
 
 ```
@@ -43,7 +45,7 @@ And an extern declaration as well near the top...
 ```
 extern char* printHostInfo(void);
 ```
-
+## Write code to implement printHostInfo()
 Create an objective-c file in the kernel subdirectory called hostinfo.m
 
 ```
@@ -199,7 +201,7 @@ char* printHostInfo(void) {
 }
 ```
 
-Compile the code and then you should be able to 
+Compile the code and then you should be able to... 
 
 ```
 prompt> cat /proc/ish/host_info
