@@ -112,6 +112,7 @@ If you add a new test for a package, please add a line (same if package was alre
 | `qemu` | No | Bad system call (sys_splice missing on emu/sys_bpf missing on qemu_img) | 491 |
 | `asciiquarium` | Yes | | 494 |
 | `exa` | Yes | | 494 |
+| `mutt` | Yes | | 494 |
 
 Testers:
 jusdepatate, Mnpn, elchris414, JaquesBoum, wjid, DiscordDigital, Linux, assfugil, ReedSan, stheno, lkxed, Heavysnowjakarta, torsionion
