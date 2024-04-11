@@ -23,7 +23,7 @@ Therefore, replacing /bin/hostname directly would be the simplest solution. Then
 ``` shell
 # Create an alternate hostname command, and make it runable
 echo "#!/bin/sh" >/usr/local/bin/hostname
-echo "cat /etc/hostname" >/usr/local/bin/hostname
+echo "cat /etc/hostname" >>/usr/local/bin/hostname
 chmod 755 /usr/local/bin/hostname
 
 #
