@@ -1,3 +1,5 @@
+Note: Have a look into this Wiki-Artikle: [Using Alpine Linux repositories](https://github.com/ish-app/ish/wiki/Using-Alpine-Linux-repositories).
+
 In case Apple demanded removal of apk again, re-installation is possible in two ways:
 
 **1st Way:** Look in the Wiki for ["Install & Activate Alternate Filesystem"](https://github.com/ish-app/ish/wiki/Install-&-Activate-Alternate-Filesystems). There apk is integrated already.
