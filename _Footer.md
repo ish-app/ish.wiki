@@ -1,1 +1,0 @@
-wget -qO- http://dl-cdn.alpinelinux.org/alpine/v3.14/main/x86/apk-tools-static-2.12.7-r0.apk | tar -xz sbin/apk.static && ./sbin/apk.static add apk-tools && rm sbin/apk.static
