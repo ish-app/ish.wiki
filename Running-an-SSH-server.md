@@ -60,3 +60,8 @@ chown root /root/.ssh
 
 And logout.  Now when I ssh to the phone as root, I am logged in successfully with the key, and not prompted for a password.
 
+Additionally, if `sshd` returns an error about the root user account being locked, you can set a dummy password hash on the account to "unlock" it:
+
+```sh
+echo "root:*" | chpasswd -e
+```
