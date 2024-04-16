@@ -25,6 +25,7 @@ My situation:
 The trouble began with use of `svn status` or `svn commit`: They recognized the directory in two variants:
 1. "original no longer exists"
 2. "not versioned"
+
 SVN searched for the directory name with "ü" but only found the variant with "u¨" on the iOS directory.
 
 And before i forget: Neither the file-manager nor `cp`converting the filename while copying or renaming. Don't use diacritics in names for folders or files! And there is another trouble lurking in the shadows: File content, if the app / command is not converting…
