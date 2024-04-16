@@ -14,7 +14,7 @@ Examples for 1st and 2nd form:
 iOS uses APFS, which stores such characters always in the **2nd**, decomposed, form.
 
 # Impact
-In normal operation filenames are read as simple byte sequences. Trouble starts, where they where interpreted…
+In normal operation file names are read as simple byte sequences. Trouble starts, where they where interpreted…
 
 My situation:
 1. A folder was mounted via `mount -f ios . workCopy`
