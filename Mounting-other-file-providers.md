@@ -25,4 +25,7 @@ To unmount when finished you can run:
 ```bash
 umount <dir>
 ```
-where `<dir>` is the directory where files were previously mounted. 
+where `<dir>` is the directory where files were previously mounted.
+
+
+See also: [Trouble with file-names and Unicode in context of iOS-mounts](Filename‐Trouble-with-Unicode)
