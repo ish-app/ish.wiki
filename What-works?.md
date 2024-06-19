@@ -113,6 +113,7 @@ If you add a new test for a package, please add a line (same if package was alre
 | `asciiquarium` | Yes | | 494 |
 | `exa` | Yes | | 494 |
 | `mutt` | Yes | | 494 |
+| `strace` | No | strace: test_ptrace_get_syscall_info: PTRACE_SETOPTIONS: Invalid argument | Alpine 3.14.3 (What is the iSH version number and how does one find it?) |
 
 Testers:
 jusdepatate, Mnpn, elchris414, JaquesBoum, wjid, DiscordDigital, Linux, assfugil, ReedSan, stheno, lkxed, Heavysnowjakarta, torsionion
