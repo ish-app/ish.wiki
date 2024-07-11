@@ -29,11 +29,13 @@ Look for a sequence resembling this: `v3.14-2023-08-15`. The release number in t
 Next, you should point to an Alpine repo, either the primary one listed below or one of its mirrors. You can use this snippet to make the change:
 
 ```sh
-echo https://dl-cdn.alpinelinux.org/alpine/v3.14/main > /etc/apk/repositories
-echo https://dl-cdn.alpinelinux.org/alpine/v3.14/community >> /etc/apk/repositories
+echo https://dl-cdn.alpinelinux.org/alpine/v3.19/main > /etc/apk/repositories
+echo https://dl-cdn.alpinelinux.org/alpine/v3.19/community >> /etc/apk/repositories
 ```
 
-If your system is not currently using the 3.14 release, either edit `/etc/apk/repositories` inside iSH after pasting, or if you're not familiar with editing Linux config files, first paste this into an environment where you're comfortable editing text files and correct the release number. Then copy the updated snippet before pasting it into iSH.
+If your system is not currently using the 3.19 release, either edit `/etc/apk/repositories` inside iSH after pasting, or if you're not familiar with editing Linux config files, first paste this into an environment where you're comfortable editing text files and correct the release number. Then copy the updated snippet before pasting it into iSH.
+
+As of 2024-07-11 TestFlight uses version 3.19 by default, and the current Alpine release is: 3.20
 
 After making this change, execute:
 
