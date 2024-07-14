@@ -47,7 +47,7 @@ If you add a new test for a package, please add a line (same if package was alre
 | `gdb` | No | Segfault, socketcall 16 |40|
 | `gdb` | Yes | | Alpine 3.14.3 |
 | `w3m` | Yes| Quits with `GC Warning: Couldn't read /proc/stat` |40|
-| `nmap` | No | Assertion failed | 40|
+| `nmap` | Yes* | *Runs with modifications to how it is executed  | 40|
 | `&`, `bg`, `fg`, `jobs`|Yes||44|| `mc` | Yes | Midnight Commander, works, including editor and connecting to sftp servers.
 | `mc` | Yes | Midnight Commander, works, including editor and connecting to sftp servers. |298|
 | `ed` | Yes | |52|
