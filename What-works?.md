@@ -4,7 +4,7 @@ If you add a new test for a package, please add a line (same if package was alre
 
 | Package name | Is working? | Notes | iSH version number |
 |:-|:-|:-|:-|
-| `adb` |Yes|`Works over WiFi` |510|
+| `adb` |Yes|`Works over WiFi, installed from package android-tools` |510|
 | `grep`, `head`, `cut`, `wc` |Yes||33|
 | `tput` |Yes||33|
 | `irssi` |Yes|| 38 |
