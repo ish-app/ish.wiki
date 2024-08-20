@@ -136,3 +136,4 @@ If you want a specific package to be tested, please add it here including specia
 | `hugo`        | Static site generator written in golang |
 | `yay`         | Yes, this is one package manager of AUR. This may sound crazy, but it may be possible to install AUR packages on Alpine. By adding package “arch-install-script”, arch-chroot, pacman and pkgbuild will appear. However, although with repositories for Arch Linux configured, almost no packages can be installed, even vim for lack of dependancies. What’s more, pkgbuild does not work for “permission denied”. |
 | `obfs4proxy`        | For using Tor bridges |
+| `caddy`       | It is a famous modern http server. It basically runs, but its performance doesn’t quite match the official description. For example, the Caddyfile in the current directory doesn’t seem to be automatically recognized and requires the --config flag to be added. |
