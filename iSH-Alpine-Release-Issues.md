@@ -43,6 +43,22 @@ causes Alpines uptime to segfault, otherwise, I have not found any issues.
 
 I (discord jaclu) have written a replacement uptime that can be used in combination with procps.
 
+### - nodejs
+
+Fails to run
+
+#### Workaround
+
+Install older 3.18 nodejs and since it can't use the current icu libs also some additional dependencies before installing npm
+
+```bash
+wget https://dl-cdn.alpinelinux.org/alpine/v3.18/community/x86/nodejs-current-20.8.1-r0.apk
+wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/icu-data-en-73.2-r2.apk
+wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/icu-libs-73.2-r2.apk
+apk add icu-data-en-73.2-r2.apk icu-libs-73.2-r2.apk nodejs-current-20.8.1-r0.apk
+rm icu-data-en-73.2-r2.apk icu-libs-73.2-r2.apk nodejs-current-20.8.1-r0.apk
+```
+
 ## Pottential Issues
 
 Problems that can't be verified by an obvious test procedure
