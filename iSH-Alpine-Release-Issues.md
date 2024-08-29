@@ -45,11 +45,11 @@ I (discord jaclu) have written a replacement uptime that can be used in combinat
 
 ### - nodejs
 
-causes: Illegal instruction 
+Causes Illegal instruction 
 
 #### Workaround
 
-Install older 3.18 nodejs and since it can't use the current icu libs also some additional dependencies before installing npm
+Install older 3.18 nodejs and since it can't use the current icu libs also some additional dependencies before installing `nodejs`
 
 ```bash
 wget https://dl-cdn.alpinelinux.org/alpine/v3.18/community/x86/nodejs-current-20.8.1-r0.apk
