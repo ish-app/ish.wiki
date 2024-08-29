@@ -1,0 +1,79 @@
+# iSH Alpine Release Issues
+
+Here I try to gather iSH status for the various Alpine releases, this is not intended to cover every Alpine packet, only core components and commonly(?) used tools.
+
+# Alpine 3.20
+
+- End of Support 2026-04-01
+- Official Alpine release
+
+## Issues
+
+- coreutils should not be installed, various things fail, for example, all /dev files are messed up
+- In addition those listed for 3.19
+
+# Alpine 3.19
+
+- End of Support 2025-11-01
+- TestFlight (as of 2024-08-29)
+
+## Issues
+
+### - sudo
+
+Causes insta-crach, even doing `sudo ls` as root triggers this. 
+
+#### Workaround
+
+Manually install sudo from 3.18 - this can be done even if 3.19 sudo has been installed.
+
+```bash
+wget https://dl-cdn.alpinelinux.org/alpine/v3.18/community/x86/sudo-1.9.13_p3-r2.apk
+apk add sudo-1.9.13_p3-r2.apk
+rm sudo-1.9.13_p3-r2.apk
+```
+
+Using apk add to install directly from a file will verison lock that package, so if the repo gets an updated version, this will not overwrite this.
+
+To delete this sudo, the normal method can be used `apk del sudo`
+
+### - procps
+
+causes Alpines uptime to segfault, otherwise, I have not found any issues. 
+
+I (discord jaclu) have written a replacement uptime that can be used in combination with procps.
+
+## Pottential Issues
+
+Problems that can't be verified by an obvious test procedure
+
+### - sqlite
+
+sqlite seems to have some stability issues, it doesn't fail directly, but when using sqlite in batch jobs with long-term constant adding or querying of records I (jaclu) noticed that iSH had a much higher risk of random death than previously. Sqlite from Alpine 3.18 seemed to solve that issue for me
+
+```bash
+wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/sqlite-libs-3.41.2-r3.apk
+wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/sqlite-3.41.2-r3.apk 
+apk add sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
+sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
+```
+
+# Alpine 3.18
+
+- End of Support 2025-05-01
+
+No issues with core functionalities, recommended for general usage
+
+## Issues
+
+- rust (?)
+- go (?)
+
+# Alpine 3.14
+
+- End of Support 2023-05-01
+- AppStore v1.3.2 
+
+## Issues
+
+- Has passed its End Of Life (EOL) thus security updates can not be expected
