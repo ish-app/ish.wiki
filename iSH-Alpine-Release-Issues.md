@@ -45,7 +45,7 @@ I (discord jaclu) have written a replacement uptime that can be used in combinat
 
 ### - nodejs
 
-Fails to run
+causes: Illegal instruction 
 
 #### Workaround
 
