@@ -69,7 +69,7 @@ sqlite seems to have some stability issues, it doesn't fail directly, but when u
 wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/sqlite-libs-3.41.2-r3.apk
 wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/sqlite-3.41.2-r3.apk 
 apk add sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
-sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
+rm sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
 ```
 
 # Alpine 3.18
