@@ -33,9 +33,7 @@ apk add sudo-1.9.13_p3-r2.apk
 rm sudo-1.9.13_p3-r2.apk
 ```
 
-Using apk add to install directly from a file will verison lock that package, so if the repo gets an updated version, this will not overwrite this.
-
-To delete this sudo, the normal method can be used `apk del sudo`
+Using apk add to install directly from a file will verison lock that package, so if the repo gets an updated version, this will not overwrite this. A version locked package will not be upgraded by an unintentional `apk add sudo` To delete this sudo, the normal method can be used `apk del sudo`
 
 ### - procps
 
