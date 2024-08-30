@@ -15,11 +15,10 @@ Here I try to gather iSH status for the various Alpine releases, this is not int
 ### - vim
 
 Intermittent Crashes:  
-While editing text:  displays "RT32", aborts, returns execution to iSH command line without clearing screen. 
-- or
+- While editing text:  displays "RT32", aborts, returns execution to iSH command line without clearing screen. 
+- When loading a file:  displays "RT32", file doesn't load, returns execution to iSH command line.
 
-When loading a file:  displays "RT32", file doesn't load, returns execution to iSH command line.
-- Same crashes happened in Alpine 3.19 and 3.18
+Same crashes happened in Alpine 3.19 and 3.18
 
 
 # Alpine 3.19
@@ -43,7 +42,12 @@ apk add sudo-1.9.13_p3-r2.apk
 rm sudo-1.9.13_p3-r2.apk
 ```
 
-Using apk add to install directly from a file will verison lock that package, so if the repo gets an updated version, this will not overwrite this. A version locked package will not be upgraded by an unintentional `apk add sudo` To delete this sudo, the normal method can be used `apk del sudo`
+To version lock this sudo, preventing it from being replaced after an updated sudo comes out, a bit of manual fiddling is needed, since the normal method using `apk add foo=version` can not be used for downloaded .apk files. This should prevent any future `apk upgrade` from replaceing it, but be aware `apk add -u sudo` will ignore version locks and forecefully install the latest version, thus making sudo unusable again.
+
+```bash
+sed -i '/^sudo/d' /etc/apk/world
+echo "sudo=1.9.13_p3-r2" >> /etc/apk/world
+```
 
 ### - procps
 
@@ -57,7 +61,7 @@ Causes Illegal instruction
 
 #### Workaround
 
-Install older 3.18 nodejs and since it can't use the current icu libs also some additional dependencies before installing `nodejs`
+Install older 3.18 nodejs and since it can't use the current icu libs also some additional dependencies before installing `nodejs`. See sudo above on how to version lock the packages
 
 ```bash
 wget https://dl-cdn.alpinelinux.org/alpine/v3.18/community/x86/nodejs-current-20.8.1-r0.apk
@@ -73,7 +77,7 @@ Problems that can't be verified by an obvious test procedure
 
 ### - sqlite
 
-sqlite seems to have some stability issues, it doesn't fail directly, but when using sqlite in batch jobs with long-term constant adding or querying of records I (jaclu) noticed that iSH had a much higher risk of random death than previously. Sqlite from Alpine 3.18 seemed to solve that issue for me
+sqlite seems to have some stability issues, it doesn't fail directly, but when using sqlite in batch jobs with long-term constant adding or querying of records I (jaclu) noticed that iSH had a much higher risk of random death than previously. Sqlite from Alpine 3.18 seemed to solve that issue for me. See sudo above on how to version lock the packages.
 
 ```bash
 wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/sqlite-libs-3.41.2-r3.apk
