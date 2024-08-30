@@ -89,6 +89,8 @@ rm sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
 No issues with core functionalities, recommended for general usage
 
 ## Issues
+- Neovim
+On running built-in commands like Lexplore,checkhealth ish completely without any messages in screen freezes requiring restarting the app
 
 - rust (?)
 - go (?)
