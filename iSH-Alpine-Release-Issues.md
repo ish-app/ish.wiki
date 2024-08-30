@@ -14,13 +14,14 @@ Here I try to gather iSH status for the various Alpine releases, this is not int
 
 ### - vim
 
-intermittent crashes:
-while editing text
-  displays "RT32", aborts, returns execution to iSH command line without clearing screen, 
-or 
-when loading a file
-  displays "RT32", file doesn't load, returns execution to iSH command line.
-  Same crashes happened in Alpine 3.19 and 3.18
+intermittent crashes:  
+while editing text:  displays "RT32", aborts, returns execution to iSH command line without clearing screen, 
+
+## or 
+
+when loading a file:  displays "RT32", file doesn't load, returns execution to iSH command line.
+
+## Same crashes happened in Alpine 3.19 and 3.18
 
 
 # Alpine 3.19
