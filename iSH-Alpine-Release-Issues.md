@@ -12,6 +12,17 @@ Here I try to gather iSH status for the various Alpine releases, this is not int
 - coreutils should not be installed, various things fail, for example, all /dev files are messed up
 - In addition those listed for 3.19
 
+### - vim
+
+intermittent crashes:
+while editing text
+  displays "RT32", aborts, returns execution to iSH command line without clearing screen.
+or
+when loading a file
+  displays "RT32", file doesn't load, returns execution to iSH command line.
+Same crashes happened in Alpine 3.19 and 3.18
+
+
 # Alpine 3.19
 
 - End of Support 2025-11-01
