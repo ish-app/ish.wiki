@@ -45,8 +45,8 @@ rm sudo-1.9.13_p3-r2.apk
 To version lock this sudo, preventing it from being replaced after an updated sudo comes out, a bit of manual fiddling is needed, since the normal method using `apk add foo=version` can not be used for downloaded .apk files. This should prevent any future `apk upgrade` from replaceing it, but be aware `apk add -u sudo` will ignore version locks and forecefully install the latest version, thus making sudo unusable again.
 
 ```bash
-sed -i '/^sudo/d' /etc/apk/world
-echo "sudo=1.9.13_p3-r2" >> /etc/apk/world
+sed -i '/^sudo/d' /etc/apk/world           # remove the old entry
+echo "sudo=1.9.13_p3-r2" >> /etc/apk/world # add a version lock entry
 ```
 
 ### - procps
