@@ -10,6 +10,7 @@ Here I try to gather iSH status for the various Alpine releases, this is not int
 ## Issues
 
 - coreutils should not be installed, various things fail, for example, all /dev files are messed up
+- rust fails since 3.17
 - In addition those listed for 3.19
 
 ### - vim
@@ -27,6 +28,8 @@ Same crashes happened in Alpine 3.19 and 3.18
 - TestFlight (as of 2024-08-29)
 
 ## Issues
+
+- rust fails since 3.17
 
 ### - sudo
 
