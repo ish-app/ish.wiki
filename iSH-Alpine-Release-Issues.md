@@ -37,20 +37,18 @@ Causes insta-crach, even doing `sudo ls` as root triggers this.
 
 #### Workaround
 
-Manually install sudo from 3.18 - this can be done even if 3.19 sudo has been installed.
+Manually install sudo from 3.18 - this can be done even if sudo has already been installed.
 
 ```bash
-wget https://dl-cdn.alpinelinux.org/alpine/v3.18/community/x86/sudo-1.9.13_p3-r2.apk
-apk add sudo-1.9.13_p3-r2.apk
-rm sudo-1.9.13_p3-r2.apk
+apk add sudo=1.9.13_p3-r2 \
+    --repository=https://dl-cdn.alpinelinux.org/alpine/v3.18/community
 ```
 
-To version lock this sudo, preventing it from being replaced after an updated sudo comes out, a bit of manual fiddling is needed, since the normal method using `apk add foo=version` can not be used for downloaded .apk files. This should prevent any future `apk upgrade` from replaceing it, but be aware `apk add -u sudo` will ignore version locks and forecefully install the latest version, thus making sudo unusable again.
-
-```bash
-sed -i '/^sudo/d' /etc/apk/world           # remove the old entry
-echo "sudo=1.9.13_p3-r2" >> /etc/apk/world # add a version lock entry
-```
+By specifying the intended version during apk add, if the repository URL is wrong, or if the package 
+was in main instead of community etc, apk won't default to install the Alpine 3.19 sudo it is aware of.
+Instead, it fails with `ERROR: unable to select packages:`
+This also has the benefit of version locking sudo, to prevent any new 3.19 sudo version from replacing it
+as result of a future `apk upgrade`
 
 ### - procps
 
@@ -64,29 +62,27 @@ Causes Illegal instruction
 
 #### Workaround
 
-Install older 3.18 nodejs and since it can't use the current icu libs also some additional dependencies before installing `nodejs`. See sudo above on how to version lock the packages
+Install older 3.18 nodejs and since it can't use the current icu libs also some additional dependencies before installing `nodejs`.
+
+Since icu packages are in main and nodejs is in community, we need to refer to both extra repos
 
 ```bash
-wget https://dl-cdn.alpinelinux.org/alpine/v3.18/community/x86/nodejs-current-20.8.1-r0.apk
-wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/icu-data-en-73.2-r2.apk
-wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/icu-libs-73.2-r2.apk
-apk add icu-data-en-73.2-r2.apk icu-libs-73.2-r2.apk nodejs-current-20.8.1-r0.apk
-rm icu-data-en-73.2-r2.apk icu-libs-73.2-r2.apk nodejs-current-20.8.1-r0.apk
+apk add icu-libs=73.2-r2 icu-data-en=73.2-r2 nodejs-current=20.8.1-r0 \
+    --repository=https://dl-cdn.alpinelinux.org/alpine/v3.18/community \
+    --repository=https://dl-cdn.alpinelinux.org/alpine/v3.18/main
 ```
 
-## Pottential Issues
+## Potential Issues
 
 Problems that can't be verified by an obvious test procedure
 
 ### - sqlite
 
-sqlite seems to have some stability issues, it doesn't fail directly, but when using sqlite in batch jobs with long-term constant adding or querying of records I (jaclu) noticed that iSH had a much higher risk of random death than previously. Sqlite from Alpine 3.18 seemed to solve that issue for me. See sudo above on how to version lock the packages.
+sqlite seems to have some stability issues, it doesn't fail directly, but when using sqlite in batch jobs with long-term constant adding or querying of records I (jaclu) noticed that iSH had a much higher risk of random death than previously. Sqlite from Alpine 3.18 seemed to solve that issue for me.
 
 ```bash
-wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/sqlite-libs-3.41.2-r3.apk
-wget https://dl-cdn.alpinelinux.org/alpine/v3.18/main/x86/sqlite-3.41.2-r3.apk 
-apk add sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
-rm sqlite-3.41.2-r3.apk sqlite-libs-3.41.2-r3.apk
+apk add sqlite=3.41.2-r3 sqlite-libs=3.41.2-r3 \
+    --repository=https://dl-cdn.alpinelinux.org/alpine/v3.18/main
 ```
 
 # Alpine 3.18
