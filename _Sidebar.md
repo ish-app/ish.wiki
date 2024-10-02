@@ -15,7 +15,7 @@
 
 * [Contributing to iSH Development](https://github.com/ish-app/ish/wiki/Contributing-to-iSH-Development)
 * [How to add a new Character Device to iSH](https://github.com/ish-app/ish/wiki/Adding-a-character-device-to-iSH)
-* [How to add a new device to /proc/ish](https://github.com/ish-app/ish/wiki/How-to-add-a-new-device-to---proc-ish)
+* [How to add a new entry to /proc/ish](https://github.com/ish-app/ish/wiki/How-to-add-a-new-device-to---proc-ish)
 
 ## Tutorials (General)
 
