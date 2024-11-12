@@ -116,6 +116,7 @@ If you add a new test for a package, please add a line (same if package was alre
 | `exa` | Yes | | 494 |
 | `mutt` | Yes | | 494 |
 | `strace` | No | strace: test_ptrace_get_syscall_info: PTRACE_SETOPTIONS: Invalid argument | Alpine 3.14.3 (What is the iSH version number and how does one find it?) |
+|`helix` |yes |only version 22.03-r0 available from this repository: https://dl-cdn.alpinelinux.org/alpine/v3.16/community|756|
 
 Testers:
 jusdepatate, Mnpn, elchris414, JaquesBoum, wjid, DiscordDigital, Linux, assfugil, ReedSan, stheno, lkxed, Heavysnowjakarta, torsionion, kaikunxp
