@@ -20,13 +20,12 @@ killall -9 cat
 
 If you use services and OpenRC, here is a service script that automates the task at every startup. Save it as `/etc/init.d/runbg`.
 
-Then add the script to your startup services:
+Then make the script executable and add it to your startup services:
 
 ```sh
+chmod 755 /etc/init.d/runbg
 rc-update add runbg default
 ```
-
-Replace `default` with `sysinit` if you don't want to switch to the default runlevel in your `inittab`.
 
 ### Service Script
 
