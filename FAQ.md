@@ -37,6 +37,3 @@ You can look up the instructions by number [here](https://github.com/torvalds/li
 - Read and download the sources of web pages with `curl` and `wget`
 - Use `gpg` to encrypt, decrypt, sign, and verify the signatures of files
 - Create and extract `tar` and `zip` archives
-
-### Q: Where can I get help for using [malicious tool]?
-**A:** [This link](https://idiot.razor0.repl.co/) might be useful.
