@@ -1,3 +1,5 @@
+You can also [view files in Files app](View-iSH-files-in-Files-App).
+
 To mount other file providers in iSH, you can simply run
 ```bash
 mount -t ios <src> <dst>
