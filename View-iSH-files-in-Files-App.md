@@ -6,3 +6,5 @@
 <img src="https://user-images.githubusercontent.com/8845353/71757350-c711fa80-2e5a-11ea-90c6-d30dd77821f9.jpeg" alt="Arrow pointing to toggle next to iSH" width="30%" /> 
 
 You can now see iSH's files in the app.
+
+If you want to see iPhone files in the iSH app, refer to [this page](Mounting-other-file-providers).
