@@ -6,5 +6,6 @@ I want to put some technical documentation and stuff here, but I haven't actuall
 
 * How to use debug logging (or should that go in HACKING.md?)
 * How the "JIT" actually works
+* A very simple beginner guide, which teaches commands like `ls` and `cd`
 
 If you want to help out by writing documentation on iSH, go ahead and create a page. It's a wiki, after all.
