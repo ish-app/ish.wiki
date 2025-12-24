@@ -38,6 +38,10 @@ And this:
 
 While it can be spammy and annoying, they do not seem to affect the BASIC functionality of nmap.
 
+In addition, because ish is based on alpine linux images, the nmap package does not have the required files to run any nmap script engine scripts. A common nmap option that uses the NSE is -A, which does OS and service detection.
+
+To enable the NSE, run `apk add nmap-scripts`
+
 Copy Pasta:
 ```
 adduser nmap
