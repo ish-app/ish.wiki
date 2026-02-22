@@ -1,1 +1,0 @@
-lynx osxdaily.com
