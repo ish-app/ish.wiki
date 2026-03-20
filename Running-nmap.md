@@ -43,11 +43,10 @@ In addition, because ish is based on alpine linux images, the nmap package does 
 To enable the NSE, run `apk add nmap-scripts`
 
 Copy Pasta:
-```
-adduser nmap
+```sh
 apk add sudo
 echo "%wheel ALL=(ALL) ALL" > /etc/sudoers.d/wheel
-adduser nmap wheel
+adduser -S -D -H -h /dev/null -s /bin/ash nmap wheel
 apk add runuser
 alias nmap="runuser -u nmap -- nmap"
 echo "alias nmap=\"runuser -u nmap -- nmap\"" >> /etc/profile
