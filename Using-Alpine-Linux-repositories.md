@@ -35,7 +35,7 @@ echo https://dl-cdn.alpinelinux.org/alpine/v3.19/community >> /etc/apk/repositor
 
 If your system is not currently using the 3.19 release, either edit `/etc/apk/repositories` inside iSH after pasting, or if you're not familiar with editing Linux config files, first paste this into an environment where you're comfortable editing text files and correct the release number. Then copy the updated snippet before pasting it into iSH.
 
-As of 2024-07-11 TestFlight uses version 3.19 by default, and the current Alpine release is: 3.20
+As of March 20, 2026 TestFlight uses version 3.19 by default, and the current Alpine release is 3.23
 
 After making this change, execute:
 
