@@ -40,7 +40,7 @@ As of March 20, 2026 TestFlight uses version 3.19 by default, and the current Al
 After making this change, execute:
 
 ```sh
-apk upgrade && apk fix
+apk upgrade -U && apk fix
 ```
 
 Since you have not changed the Alpine release, this procedure doesn't constitute a full system upgrade; you've simply adjusted the source from which you retrieve information about current package availability. Consequently, there's no need to reboot once this process has completed.
@@ -49,4 +49,4 @@ Since you have not changed the Alpine release, this procedure doesn't constitute
 
 - [index.txt](https://github.com/ish-app/ish/blob/master/deps/aports/community/x86/index.txt) currently points to v3.14. Once this file points to a newer version, the above commands can be updated to match.
 - iSH has its own repositories so the app is entirely self-contained and iSH with `apk` can pass app review. The repositories are a pseudo `apk` filesystem mounted on /ish/apk that when read, will actually download from App Store as on-demand resources. It also means that Apple can review all packages in iSH's repositories.
-- As explained in /etc/apk/repositories, the Alpine Linux repositories will be replaced by iSH's repositories after an `apk update` command is run.
+- As explained in /etc/apk/repositories, the Alpine Linux repositories will be replaced by iSH's repositories after an `apk update` command is run. BUT, only if you have not followed the “Disabling Auto Update of Repository File” section
